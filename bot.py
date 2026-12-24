@@ -11,7 +11,7 @@ from sheets_manager import SheetsManager
 from database import Database
 from datetime import datetime, timedelta
 
-TOKEN = "9290925337:AAEpkUlkNYkOIInb6ZUrM-T6JnYhZDNiXGQ"
+TOKEN = "ВСТАВЬТЕ_ВАШ_ТОКЕН"
 
 # --- ВАЖНО: НЕ создаём connector здесь, на уровне модуля! ---
 # Создадим его позже, внутри main(), когда event loop уже запущен
